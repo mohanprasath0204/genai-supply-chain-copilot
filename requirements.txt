@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+psycopg2-binary
+google-generativeai
+python-dotenv
+pydantic
+streamlit
+pandas
+requests

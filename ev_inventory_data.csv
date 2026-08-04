@@ -1,0 +1,351 @@
+sku_id,description,station,inventory_level,reorder_point,safety_stock,supplier_name,lead_time_days
+ATH-HAR-0001,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,311,204,128,DynoWires Ltd,11
+ATH-MCU-0002,Motor Control Unit - Ver A,Station 5 - Powertrain,215,136,79,Apex Components,6
+ATH-SUS-0003,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,343,184,96,DynoWires Ltd,12
+ATH-BAT-0004,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,75,195,103,VoltCharge India,7
+ATH-FAS-0005,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,411,200,123,DynoWires Ltd,6
+ATH-BAT-0006,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,80,156,111,AutoCast Tech,6
+ATH-MCU-0007,Motor Control Unit - Ver C,Station 5 - Powertrain,31,198,128,Apex Components,3
+ATH-FAS-0008,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,176,175,133,VoltCharge India,8
+ATH-MCU-0009,Motor Control Unit - Ver C,Station 5 - Powertrain,312,171,123,VoltCharge India,10
+ATH-BAT-0010,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,230,175,125,Apex Components,10
+ATH-HAR-0011,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,370,154,58,ElecDrive Systems,10
+ATH-HAR-0012,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,137,101,69,VoltCharge India,7
+ATH-FAS-0013,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,320,158,126,DynoWires Ltd,9
+ATH-SUS-0014,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,332,120,82,AutoCast Tech,7
+ATH-CAS-0015,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,281,138,72,DynoWires Ltd,7
+ATH-FAS-0016,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,134,75,45,Apex Components,3
+ATH-HAR-0017,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,180,167,104,ElecDrive Systems,5
+ATH-BAT-0018,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,278,126,84,ElecDrive Systems,11
+ATH-BAT-0019,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,240,121,53,AutoCast Tech,10
+ATH-CAS-0020,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,37,160,62,ElecDrive Systems,5
+ATH-FAS-0021,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,206,85,46,VoltCharge India,9
+ATH-FAS-0022,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,434,188,130,ElecDrive Systems,10
+ATH-HAR-0023,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,280,136,101,AutoCast Tech,10
+ATH-BAT-0024,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,189,173,104,AutoCast Tech,7
+ATH-FAS-0025,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,329,146,70,ElecDrive Systems,11
+ATH-BAT-0026,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,243,241,145,ElecDrive Systems,7
+ATH-SUS-0027,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,217,161,127,VoltCharge India,10
+ATH-MCU-0028,Motor Control Unit - Ver C,Station 5 - Powertrain,363,158,106,AutoCast Tech,8
+ATH-CAS-0029,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,417,173,98,AutoCast Tech,6
+ATH-MCU-0030,Motor Control Unit - Ver C,Station 5 - Powertrain,367,240,143,Apex Components,8
+ATH-SUS-0031,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,381,199,144,Apex Components,5
+ATH-MCU-0032,Motor Control Unit - Ver A,Station 5 - Powertrain,420,213,137,Apex Components,3
+ATH-FAS-0033,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,169,144,72,VoltCharge India,6
+ATH-BAT-0034,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,237,149,80,AutoCast Tech,9
+ATH-SUS-0035,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,98,90,48,DynoWires Ltd,10
+ATH-CAS-0036,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,88,179,132,ElecDrive Systems,6
+ATH-FAS-0037,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,276,122,65,AutoCast Tech,5
+ATH-FAS-0038,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,247,177,98,ElecDrive Systems,9
+ATH-SUS-0039,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,136,244,145,VoltCharge India,11
+ATH-CAS-0040,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,325,144,112,Apex Components,8
+ATH-HAR-0041,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,232,197,140,AutoCast Tech,7
+ATH-MCU-0042,Motor Control Unit - Ver C,Station 5 - Powertrain,178,169,79,Apex Components,3
+ATH-BAT-0043,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,57,217,133,DynoWires Ltd,5
+ATH-CAS-0044,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,229,179,119,DynoWires Ltd,11
+ATH-MCU-0045,Motor Control Unit - Ver C,Station 5 - Powertrain,314,186,109,VoltCharge India,4
+ATH-MCU-0046,Motor Control Unit - Ver B,Station 5 - Powertrain,257,220,147,AutoCast Tech,5
+ATH-MCU-0047,Motor Control Unit - Ver B,Station 5 - Powertrain,14,115,42,AutoCast Tech,3
+ATH-MCU-0048,Motor Control Unit - Ver C,Station 5 - Powertrain,226,196,149,AutoCast Tech,8
+ATH-BAT-0049,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,223,133,82,ElecDrive Systems,5
+ATH-CAS-0050,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,344,196,103,AutoCast Tech,7
+ATH-CAS-0051,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,110,161,116,AutoCast Tech,11
+ATH-SUS-0052,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,297,232,132,DynoWires Ltd,4
+ATH-MCU-0053,Motor Control Unit - Ver B,Station 5 - Powertrain,179,91,45,Apex Components,8
+ATH-MCU-0054,Motor Control Unit - Ver C,Station 5 - Powertrain,180,114,49,DynoWires Ltd,5
+ATH-CAS-0055,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,108,93,57,VoltCharge India,5
+ATH-CAS-0056,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,318,90,43,ElecDrive Systems,10
+ATH-BAT-0057,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,52,155,117,DynoWires Ltd,11
+ATH-SUS-0058,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,327,238,150,VoltCharge India,6
+ATH-MCU-0059,Motor Control Unit - Ver C,Station 5 - Powertrain,345,120,74,Apex Components,8
+ATH-BAT-0060,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,177,154,92,DynoWires Ltd,4
+ATH-MCU-0061,Motor Control Unit - Ver B,Station 5 - Powertrain,429,181,129,ElecDrive Systems,4
+ATH-CAS-0062,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,249,145,50,Apex Components,8
+ATH-MCU-0063,Motor Control Unit - Ver A,Station 5 - Powertrain,179,124,53,ElecDrive Systems,6
+ATH-MCU-0064,Motor Control Unit - Ver B,Station 5 - Powertrain,196,193,116,Apex Components,11
+ATH-FAS-0065,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,48,245,150,AutoCast Tech,5
+ATH-FAS-0066,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,41,170,127,AutoCast Tech,8
+ATH-BAT-0067,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,184,158,102,DynoWires Ltd,12
+ATH-SUS-0068,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,192,158,97,Apex Components,5
+ATH-FAS-0069,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,183,151,72,DynoWires Ltd,12
+ATH-FAS-0070,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,26,117,45,VoltCharge India,6
+ATH-MCU-0071,Motor Control Unit - Ver A,Station 5 - Powertrain,386,228,150,Apex Components,10
+ATH-FAS-0072,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,5,188,104,ElecDrive Systems,3
+ATH-CAS-0073,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,288,99,61,DynoWires Ltd,7
+ATH-CAS-0074,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,127,127,56,AutoCast Tech,11
+ATH-MCU-0075,Motor Control Unit - Ver C,Station 5 - Powertrain,183,134,72,VoltCharge India,7
+ATH-SUS-0076,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,156,140,92,Apex Components,10
+ATH-HAR-0077,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,153,119,84,ElecDrive Systems,6
+ATH-BAT-0078,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,420,211,138,ElecDrive Systems,3
+ATH-BAT-0079,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,139,125,42,AutoCast Tech,12
+ATH-HAR-0080,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,363,176,116,ElecDrive Systems,6
+ATH-BAT-0081,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,275,142,61,DynoWires Ltd,4
+ATH-SUS-0082,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,151,129,46,AutoCast Tech,7
+ATH-SUS-0083,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,40,188,141,ElecDrive Systems,8
+ATH-FAS-0084,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,242,183,103,VoltCharge India,7
+ATH-MCU-0085,Motor Control Unit - Ver A,Station 5 - Powertrain,264,170,122,DynoWires Ltd,4
+ATH-FAS-0086,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,393,193,147,DynoWires Ltd,9
+ATH-HAR-0087,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,42,181,113,DynoWires Ltd,7
+ATH-HAR-0088,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,40,120,46,ElecDrive Systems,3
+ATH-HAR-0089,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,340,132,51,VoltCharge India,11
+ATH-SUS-0090,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,349,212,134,AutoCast Tech,5
+ATH-MCU-0091,Motor Control Unit - Ver A,Station 5 - Powertrain,195,148,104,AutoCast Tech,3
+ATH-HAR-0092,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,228,157,64,DynoWires Ltd,8
+ATH-FAS-0093,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,281,213,127,DynoWires Ltd,5
+ATH-SUS-0094,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,223,101,55,VoltCharge India,7
+ATH-HAR-0095,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,356,197,149,VoltCharge India,8
+ATH-CAS-0096,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,384,182,119,Apex Components,10
+ATH-HAR-0097,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,390,160,101,Apex Components,8
+ATH-BAT-0098,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,231,167,103,AutoCast Tech,5
+ATH-BAT-0099,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,100,185,112,ElecDrive Systems,6
+ATH-MCU-0100,Motor Control Unit - Ver B,Station 5 - Powertrain,210,89,59,DynoWires Ltd,11
+ATH-FAS-0101,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,280,179,119,AutoCast Tech,9
+ATH-MCU-0102,Motor Control Unit - Ver C,Station 5 - Powertrain,215,166,94,AutoCast Tech,4
+ATH-HAR-0103,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,292,149,64,Apex Components,6
+ATH-CAS-0104,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,134,108,62,ElecDrive Systems,11
+ATH-CAS-0105,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,169,167,86,ElecDrive Systems,8
+ATH-MCU-0106,Motor Control Unit - Ver C,Station 5 - Powertrain,206,151,105,AutoCast Tech,7
+ATH-SUS-0107,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,260,142,92,Apex Components,5
+ATH-MCU-0108,Motor Control Unit - Ver A,Station 5 - Powertrain,232,94,51,Apex Components,9
+ATH-MCU-0109,Motor Control Unit - Ver A,Station 5 - Powertrain,234,199,109,DynoWires Ltd,10
+ATH-FAS-0110,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,373,147,98,DynoWires Ltd,3
+ATH-FAS-0111,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,119,116,53,Apex Components,5
+ATH-FAS-0112,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,180,138,55,ElecDrive Systems,9
+ATH-SUS-0113,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,169,108,60,ElecDrive Systems,12
+ATH-SUS-0114,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,284,132,102,ElecDrive Systems,4
+ATH-MCU-0115,Motor Control Unit - Ver A,Station 5 - Powertrain,196,172,117,AutoCast Tech,8
+ATH-HAR-0116,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,366,166,113,Apex Components,10
+ATH-BAT-0117,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,449,214,115,AutoCast Tech,11
+ATH-CAS-0118,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,292,135,64,ElecDrive Systems,7
+ATH-CAS-0119,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,268,113,54,VoltCharge India,9
+ATH-HAR-0120,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,101,180,128,DynoWires Ltd,7
+ATH-BAT-0121,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,370,217,144,DynoWires Ltd,8
+ATH-CAS-0122,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,299,210,116,DynoWires Ltd,8
+ATH-HAR-0123,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,180,139,56,AutoCast Tech,10
+ATH-BAT-0124,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,165,121,41,VoltCharge India,5
+ATH-BAT-0125,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,388,209,119,Apex Components,7
+ATH-BAT-0126,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,326,149,97,AutoCast Tech,3
+ATH-CAS-0127,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,387,223,139,DynoWires Ltd,12
+ATH-HAR-0128,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,389,140,96,VoltCharge India,9
+ATH-FAS-0129,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,45,113,51,ElecDrive Systems,6
+ATH-BAT-0130,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,188,124,84,VoltCharge India,5
+ATH-HAR-0131,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,307,78,44,Apex Components,9
+ATH-FAS-0132,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,289,140,50,DynoWires Ltd,3
+ATH-FAS-0133,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,230,148,56,Apex Components,11
+ATH-MCU-0134,Motor Control Unit - Ver B,Station 5 - Powertrain,28,155,96,Apex Components,10
+ATH-FAS-0135,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,290,167,115,DynoWires Ltd,11
+ATH-CAS-0136,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,379,155,101,ElecDrive Systems,11
+ATH-CAS-0137,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,359,193,104,DynoWires Ltd,7
+ATH-SUS-0138,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,362,154,118,ElecDrive Systems,3
+ATH-BAT-0139,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,304,144,52,DynoWires Ltd,7
+ATH-CAS-0140,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,18,155,122,VoltCharge India,4
+ATH-HAR-0141,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,470,230,132,Apex Components,12
+ATH-CAS-0142,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,361,125,87,Apex Components,4
+ATH-SUS-0143,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,302,159,122,ElecDrive Systems,4
+ATH-HAR-0144,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,228,161,69,Apex Components,9
+ATH-FAS-0145,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,357,223,137,AutoCast Tech,6
+ATH-CAS-0146,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,391,183,97,VoltCharge India,5
+ATH-CAS-0147,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,134,134,83,DynoWires Ltd,3
+ATH-SUS-0148,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,142,90,56,VoltCharge India,4
+ATH-HAR-0149,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,437,215,124,VoltCharge India,4
+ATH-MCU-0150,Motor Control Unit - Ver B,Station 5 - Powertrain,395,149,102,AutoCast Tech,8
+ATH-FAS-0151,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,311,235,135,VoltCharge India,8
+ATH-CAS-0152,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,273,167,111,VoltCharge India,7
+ATH-MCU-0153,Motor Control Unit - Ver C,Station 5 - Powertrain,414,220,147,DynoWires Ltd,10
+ATH-FAS-0154,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,330,134,44,VoltCharge India,7
+ATH-BAT-0155,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,76,165,124,Apex Components,9
+ATH-SUS-0156,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,297,101,58,AutoCast Tech,4
+ATH-BAT-0157,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,228,133,63,DynoWires Ltd,11
+ATH-FAS-0158,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,90,166,123,VoltCharge India,4
+ATH-FAS-0159,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,176,110,77,ElecDrive Systems,6
+ATH-SUS-0160,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,420,170,125,Apex Components,9
+ATH-HAR-0161,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,356,220,145,Apex Components,6
+ATH-BAT-0162,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,336,105,74,ElecDrive Systems,3
+ATH-CAS-0163,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,309,198,111,VoltCharge India,8
+ATH-SUS-0164,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,374,134,54,Apex Components,9
+ATH-FAS-0165,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,400,175,137,VoltCharge India,3
+ATH-MCU-0166,Motor Control Unit - Ver C,Station 5 - Powertrain,226,103,61,AutoCast Tech,6
+ATH-CAS-0167,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,284,197,109,AutoCast Tech,5
+ATH-SUS-0168,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,191,128,73,DynoWires Ltd,12
+ATH-CAS-0169,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,308,158,102,DynoWires Ltd,6
+ATH-BAT-0170,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,272,175,109,VoltCharge India,6
+ATH-SUS-0171,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,290,137,41,Apex Components,10
+ATH-BAT-0172,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,382,222,139,VoltCharge India,6
+ATH-FAS-0173,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,409,204,130,Apex Components,6
+ATH-HAR-0174,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,412,176,87,DynoWires Ltd,11
+ATH-CAS-0175,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,128,91,52,AutoCast Tech,6
+ATH-MCU-0176,Motor Control Unit - Ver C,Station 5 - Powertrain,250,143,50,Apex Components,3
+ATH-MCU-0177,Motor Control Unit - Ver B,Station 5 - Powertrain,232,142,49,ElecDrive Systems,12
+ATH-FAS-0178,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,350,123,89,AutoCast Tech,5
+ATH-CAS-0179,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,26,202,108,AutoCast Tech,9
+ATH-MCU-0180,Motor Control Unit - Ver C,Station 5 - Powertrain,195,112,54,AutoCast Tech,9
+ATH-SUS-0181,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,311,98,43,DynoWires Ltd,7
+ATH-HAR-0182,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,391,170,120,AutoCast Tech,10
+ATH-FAS-0183,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,243,159,104,Apex Components,11
+ATH-FAS-0184,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,309,154,91,ElecDrive Systems,3
+ATH-HAR-0185,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,232,204,118,DynoWires Ltd,4
+ATH-HAR-0186,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,428,188,137,DynoWires Ltd,4
+ATH-HAR-0187,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,290,132,96,AutoCast Tech,8
+ATH-MCU-0188,Motor Control Unit - Ver C,Station 5 - Powertrain,258,134,99,Apex Components,3
+ATH-FAS-0189,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,277,234,134,ElecDrive Systems,10
+ATH-CAS-0190,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,368,201,133,AutoCast Tech,7
+ATH-SUS-0191,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,157,98,58,AutoCast Tech,4
+ATH-MCU-0192,Motor Control Unit - Ver B,Station 5 - Powertrain,293,176,92,ElecDrive Systems,7
+ATH-BAT-0193,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,340,209,145,ElecDrive Systems,12
+ATH-MCU-0194,Motor Control Unit - Ver A,Station 5 - Powertrain,32,182,82,DynoWires Ltd,6
+ATH-CAS-0195,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,116,76,41,AutoCast Tech,3
+ATH-SUS-0196,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,124,108,68,Apex Components,9
+ATH-HAR-0197,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,378,183,148,DynoWires Ltd,10
+ATH-SUS-0198,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,329,91,49,DynoWires Ltd,12
+ATH-HAR-0199,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,243,179,137,VoltCharge India,8
+ATH-MCU-0200,Motor Control Unit - Ver A,Station 5 - Powertrain,322,148,105,VoltCharge India,4
+ATH-MCU-0201,Motor Control Unit - Ver A,Station 5 - Powertrain,5,120,52,AutoCast Tech,12
+ATH-BAT-0202,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,127,108,45,ElecDrive Systems,3
+ATH-MCU-0203,Motor Control Unit - Ver A,Station 5 - Powertrain,323,137,82,VoltCharge India,12
+ATH-CAS-0204,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,302,184,122,DynoWires Ltd,9
+ATH-CAS-0205,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,221,212,114,ElecDrive Systems,5
+ATH-HAR-0206,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,261,188,116,DynoWires Ltd,10
+ATH-HAR-0207,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,157,150,83,DynoWires Ltd,12
+ATH-CAS-0208,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,424,176,88,Apex Components,11
+ATH-BAT-0209,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,283,208,123,ElecDrive Systems,7
+ATH-HAR-0210,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,294,168,79,VoltCharge India,3
+ATH-HAR-0211,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,358,212,147,ElecDrive Systems,5
+ATH-BAT-0212,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,352,196,139,Apex Components,8
+ATH-HAR-0213,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,63,130,91,DynoWires Ltd,10
+ATH-SUS-0214,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,305,154,55,VoltCharge India,11
+ATH-MCU-0215,Motor Control Unit - Ver B,Station 5 - Powertrain,165,126,79,DynoWires Ltd,5
+ATH-FAS-0216,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,177,140,86,AutoCast Tech,5
+ATH-FAS-0217,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,32,144,94,AutoCast Tech,3
+ATH-MCU-0218,Motor Control Unit - Ver B,Station 5 - Powertrain,177,171,126,Apex Components,12
+ATH-HAR-0219,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,177,175,139,AutoCast Tech,4
+ATH-BAT-0220,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,23,121,57,DynoWires Ltd,10
+ATH-FAS-0221,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,330,206,134,AutoCast Tech,6
+ATH-CAS-0222,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,379,169,98,DynoWires Ltd,3
+ATH-FAS-0223,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,13,138,44,ElecDrive Systems,6
+ATH-MCU-0224,Motor Control Unit - Ver A,Station 5 - Powertrain,247,218,139,DynoWires Ltd,5
+ATH-FAS-0225,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,312,236,147,VoltCharge India,11
+ATH-CAS-0226,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,190,113,83,ElecDrive Systems,7
+ATH-SUS-0227,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,282,238,141,DynoWires Ltd,8
+ATH-MCU-0228,Motor Control Unit - Ver A,Station 5 - Powertrain,175,160,65,AutoCast Tech,5
+ATH-HAR-0229,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,385,188,113,VoltCharge India,4
+ATH-MCU-0230,Motor Control Unit - Ver C,Station 5 - Powertrain,242,155,111,DynoWires Ltd,7
+ATH-FAS-0231,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,280,168,130,DynoWires Ltd,3
+ATH-HAR-0232,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,92,87,50,Apex Components,4
+ATH-FAS-0233,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,242,187,95,AutoCast Tech,12
+ATH-SUS-0234,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,362,143,89,DynoWires Ltd,7
+ATH-SUS-0235,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,91,85,51,VoltCharge India,11
+ATH-MCU-0236,Motor Control Unit - Ver B,Station 5 - Powertrain,228,172,121,DynoWires Ltd,8
+ATH-SUS-0237,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,380,160,119,VoltCharge India,12
+ATH-HAR-0238,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,349,167,134,Apex Components,8
+ATH-SUS-0239,Front Suspension Strut - Ver A,Station 1 - Frame Assembly,398,161,86,ElecDrive Systems,5
+ATH-MCU-0240,Motor Control Unit - Ver B,Station 5 - Powertrain,381,136,95,AutoCast Tech,3
+ATH-CAS-0241,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,23,153,86,Apex Components,9
+ATH-BAT-0242,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,149,141,67,ElecDrive Systems,6
+ATH-BAT-0243,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,353,215,122,ElecDrive Systems,10
+ATH-FAS-0244,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,389,243,149,ElecDrive Systems,10
+ATH-CAS-0245,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,291,180,115,VoltCharge India,8
+ATH-BAT-0246,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,12,168,131,Apex Components,10
+ATH-CAS-0247,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,404,168,76,VoltCharge India,12
+ATH-MCU-0248,Motor Control Unit - Ver C,Station 5 - Powertrain,373,151,73,AutoCast Tech,8
+ATH-FAS-0249,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,323,122,55,ElecDrive Systems,3
+ATH-MCU-0250,Motor Control Unit - Ver A,Station 5 - Powertrain,9,108,77,AutoCast Tech,10
+ATH-SUS-0251,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,275,180,120,VoltCharge India,3
+ATH-MCU-0252,Motor Control Unit - Ver A,Station 5 - Powertrain,65,189,108,AutoCast Tech,12
+ATH-SUS-0253,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,210,103,42,AutoCast Tech,4
+ATH-SUS-0254,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,230,200,148,AutoCast Tech,4
+ATH-CAS-0255,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,184,141,61,AutoCast Tech,4
+ATH-SUS-0256,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,397,194,109,ElecDrive Systems,7
+ATH-SUS-0257,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,241,174,79,Apex Components,12
+ATH-FAS-0258,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,296,197,127,ElecDrive Systems,8
+ATH-CAS-0259,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,306,167,101,Apex Components,9
+ATH-BAT-0260,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,307,153,61,VoltCharge India,8
+ATH-BAT-0261,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,266,188,96,VoltCharge India,10
+ATH-HAR-0262,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,7,158,68,ElecDrive Systems,8
+ATH-CAS-0263,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,221,161,87,VoltCharge India,5
+ATH-MCU-0264,Motor Control Unit - Ver A,Station 5 - Powertrain,268,176,136,Apex Components,7
+ATH-MCU-0265,Motor Control Unit - Ver C,Station 5 - Powertrain,27,147,62,VoltCharge India,10
+ATH-FAS-0266,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,305,155,93,Apex Components,7
+ATH-SUS-0267,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,7,209,117,Apex Components,5
+ATH-SUS-0268,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,17,179,124,DynoWires Ltd,4
+ATH-BAT-0269,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,124,80,44,Apex Components,6
+ATH-CAS-0270,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,382,134,76,DynoWires Ltd,11
+ATH-BAT-0271,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,52,167,96,AutoCast Tech,5
+ATH-CAS-0272,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,179,150,56,ElecDrive Systems,4
+ATH-FAS-0273,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,329,130,79,DynoWires Ltd,4
+ATH-BAT-0274,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,350,168,86,AutoCast Tech,7
+ATH-BAT-0275,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,294,172,107,ElecDrive Systems,11
+ATH-CAS-0276,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,228,169,108,ElecDrive Systems,3
+ATH-SUS-0277,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,237,177,146,ElecDrive Systems,4
+ATH-BAT-0278,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,305,187,124,ElecDrive Systems,6
+ATH-BAT-0279,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,255,129,51,DynoWires Ltd,7
+ATH-CAS-0280,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,357,154,56,AutoCast Tech,8
+ATH-SUS-0281,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,318,156,116,Apex Components,5
+ATH-CAS-0282,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,234,122,65,DynoWires Ltd,7
+ATH-CAS-0283,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,199,181,125,ElecDrive Systems,12
+ATH-MCU-0284,Motor Control Unit - Ver B,Station 5 - Powertrain,352,130,48,DynoWires Ltd,8
+ATH-HAR-0285,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,57,174,90,AutoCast Tech,7
+ATH-FAS-0286,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,86,240,143,VoltCharge India,3
+ATH-HAR-0287,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,220,144,104,Apex Components,6
+ATH-MCU-0288,Motor Control Unit - Ver A,Station 5 - Powertrain,380,140,69,VoltCharge India,4
+ATH-MCU-0289,Motor Control Unit - Ver B,Station 5 - Powertrain,249,193,129,VoltCharge India,11
+ATH-FAS-0290,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,375,155,119,Apex Components,11
+ATH-HAR-0291,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,401,159,95,VoltCharge India,10
+ATH-HAR-0292,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,196,176,131,Apex Components,9
+ATH-FAS-0293,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,130,116,74,Apex Components,10
+ATH-MCU-0294,Motor Control Unit - Ver B,Station 5 - Powertrain,289,197,123,VoltCharge India,4
+ATH-FAS-0295,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,40,104,52,DynoWires Ltd,8
+ATH-CAS-0296,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,328,146,50,Apex Components,8
+ATH-CAS-0297,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,8,87,49,Apex Components,9
+ATH-SUS-0298,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,311,143,100,Apex Components,8
+ATH-CAS-0299,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,223,133,75,Apex Components,5
+ATH-MCU-0300,Motor Control Unit - Ver B,Station 5 - Powertrain,291,148,109,ElecDrive Systems,12
+ATH-HAR-0301,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,220,156,109,AutoCast Tech,5
+ATH-CAS-0302,Chassis Cast Frame - Ver A,Station 1 - Frame Assembly,294,184,111,Apex Components,9
+ATH-FAS-0303,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,54,144,71,Apex Components,3
+ATH-FAS-0304,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,424,183,117,AutoCast Tech,8
+ATH-HAR-0305,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,341,125,55,ElecDrive Systems,8
+ATH-SUS-0306,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,350,243,146,AutoCast Tech,10
+ATH-MCU-0307,Motor Control Unit - Ver A,Station 5 - Powertrain,266,103,54,DynoWires Ltd,9
+ATH-HAR-0308,Main Wiring Harness - Ver B,Station 2 - Sub-Assembly,264,183,117,Apex Components,5
+ATH-BAT-0309,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,445,206,125,VoltCharge India,4
+ATH-SUS-0310,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,379,144,95,AutoCast Tech,5
+ATH-FAS-0311,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,421,225,137,VoltCharge India,6
+ATH-BAT-0312,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,10,147,91,Apex Components,9
+ATH-CAS-0313,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,135,111,53,AutoCast Tech,3
+ATH-MCU-0314,Motor Control Unit - Ver A,Station 5 - Powertrain,311,150,112,VoltCharge India,3
+ATH-FAS-0315,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,224,168,94,DynoWires Ltd,4
+ATH-MCU-0316,Motor Control Unit - Ver A,Station 5 - Powertrain,369,194,144,Apex Components,11
+ATH-HAR-0317,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,397,189,135,AutoCast Tech,11
+ATH-MCU-0318,Motor Control Unit - Ver B,Station 5 - Powertrain,408,172,103,Apex Components,8
+ATH-FAS-0319,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,417,226,144,DynoWires Ltd,10
+ATH-FAS-0320,Industrial Fastener M6 - Ver C,Station 4 - Body Fitment,296,173,90,DynoWires Ltd,7
+ATH-CAS-0321,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,287,207,134,DynoWires Ltd,5
+ATH-SUS-0322,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,36,155,67,VoltCharge India,7
+ATH-BAT-0323,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,39,130,99,VoltCharge India,10
+ATH-BAT-0324,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,324,194,100,Apex Components,7
+ATH-HAR-0325,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,264,202,140,AutoCast Tech,8
+ATH-MCU-0326,Motor Control Unit - Ver C,Station 5 - Powertrain,7,114,81,AutoCast Tech,4
+ATH-HAR-0327,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,249,141,80,VoltCharge India,4
+ATH-MCU-0328,Motor Control Unit - Ver C,Station 5 - Powertrain,43,177,91,ElecDrive Systems,8
+ATH-CAS-0329,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,46,104,54,AutoCast Tech,3
+ATH-BAT-0330,Lithium Battery Module - Ver C,Station 3 - Battery Assembly,425,204,141,Apex Components,8
+ATH-SUS-0331,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,181,146,93,ElecDrive Systems,9
+ATH-BAT-0332,Lithium Battery Module - Ver B,Station 3 - Battery Assembly,73,176,100,AutoCast Tech,11
+ATH-FAS-0333,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,356,141,89,VoltCharge India,9
+ATH-MCU-0334,Motor Control Unit - Ver A,Station 5 - Powertrain,336,125,63,AutoCast Tech,12
+ATH-FAS-0335,Industrial Fastener M6 - Ver A,Station 4 - Body Fitment,186,134,96,DynoWires Ltd,6
+ATH-HAR-0336,Main Wiring Harness - Ver C,Station 2 - Sub-Assembly,171,166,89,ElecDrive Systems,7
+ATH-MCU-0337,Motor Control Unit - Ver C,Station 5 - Powertrain,281,224,127,VoltCharge India,9
+ATH-MCU-0338,Motor Control Unit - Ver A,Station 5 - Powertrain,20,130,53,VoltCharge India,6
+ATH-MCU-0339,Motor Control Unit - Ver A,Station 5 - Powertrain,235,180,104,AutoCast Tech,4
+ATH-CAS-0340,Chassis Cast Frame - Ver C,Station 1 - Frame Assembly,130,72,40,DynoWires Ltd,3
+ATH-FAS-0341,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,16,156,64,Apex Components,12
+ATH-SUS-0342,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,275,99,56,AutoCast Tech,6
+ATH-BAT-0343,Lithium Battery Module - Ver A,Station 3 - Battery Assembly,124,124,80,Apex Components,5
+ATH-CAS-0344,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,204,159,105,Apex Components,9
+ATH-HAR-0345,Main Wiring Harness - Ver A,Station 2 - Sub-Assembly,334,213,132,AutoCast Tech,10
+ATH-SUS-0346,Front Suspension Strut - Ver B,Station 1 - Frame Assembly,214,188,150,ElecDrive Systems,9
+ATH-SUS-0347,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,175,152,84,ElecDrive Systems,11
+ATH-CAS-0348,Chassis Cast Frame - Ver B,Station 1 - Frame Assembly,366,138,74,DynoWires Ltd,12
+ATH-FAS-0349,Industrial Fastener M6 - Ver B,Station 4 - Body Fitment,347,132,100,VoltCharge India,11
+ATH-SUS-0350,Front Suspension Strut - Ver C,Station 1 - Frame Assembly,260,123,75,DynoWires Ltd,4
