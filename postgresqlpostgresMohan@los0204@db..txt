@@ -1,3 +1,0 @@
-postgresql://postgres:Mohan@los0204@db.sopjodwaiipfxjbrough.supabase.co:5432/postgres
-
-Mohan@los0204
